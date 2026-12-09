@@ -61,19 +61,6 @@
   <script src="/assets/world/2023/scripts/carousel.js" defer></script>
   <script src="/assets/world/2023/scripts/modal_component.js" defer></script>
 
-  <script type="module">
-    import hotwiredTurbo from "https://cdn.jsdelivr.net/npm/@hotwired/turbo@latest/dist/turbo.es2017-esm.min.js";
-  </script>
-
-  <script type="text/javascript">
-    document.addEventListener("turbo:click", (event) => {
-      if (event.srcElement.closest("modal-component")) {
-        event.preventDefault()
-        Turbo.visit(event.detail.url)
-      }
-    })
-  </script>
-
   <script>
     window.intercomSettings = {
       api_base: "https://api-iam.intercom.io",
