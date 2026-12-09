@@ -61,19 +61,6 @@
   <script src="/assets/world/2023/scripts/carousel.js" defer></script>
   <script src="/assets/world/2023/scripts/modal_component.js" defer></script>
 
-  <script type="module">
-    import hotwiredTurbo from 'https://cdn.skypack.dev/@hotwired/turbo';
-  </script>
-
-  <script type="text/javascript">
-    document.addEventListener("turbo:click", (event) => {
-      if (event.srcElement.closest("modal-component")) {
-        event.preventDefault()
-        Turbo.visit(event.detail.url)
-      }
-    })
-  </script>
-
   <link rel="icon" href="/assets/images/favicon.ico" />
   <link rel="apple-touch-icon" type="image/png" href="/assets/images/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://use.typekit.net/lar2lzk.css">
@@ -85,5 +72,4 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
     rel="stylesheet">
-  <script src='https://js.tito.io/v2/with/inline' async></script>
 </head>
