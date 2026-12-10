@@ -64,20 +64,6 @@
       "agent": "Claude Code"
     },
     {
-      "id": "gpt-6-astra-medium-miniswen",
-      "name": "GPT-6 Astra",
-      "vendor_id": "openai",
-      "effort": "medium",
-      "agent": "miniswen"
-    },
-    {
-      "id": "gpt-6-astra-xhigh-miniswen",
-      "name": "GPT-6 Astra",
-      "vendor_id": "openai",
-      "effort": "xhigh",
-      "agent": "miniswen"
-    },
-    {
       "id": "gpt-6.2-astra-medium-miniswen",
       "name": "GPT-6.2 Astra",
       "vendor_id": "openai",
@@ -87,13 +73,6 @@
     {
       "id": "gpt-6.2-astra-xhigh-miniswen",
       "name": "GPT-6.2 Astra",
-      "vendor_id": "openai",
-      "effort": "xhigh",
-      "agent": "miniswen"
-    },
-    {
-      "id": "gpt-6.1-sol-xhigh-miniswen",
-      "name": "GPT-6.1 Sol",
       "vendor_id": "openai",
       "effort": "xhigh",
       "agent": "miniswen"
@@ -117,14 +96,6 @@
       "name": "Grok 4.7",
       "vendor_id": "xai",
       "effort": "high",
-      "agent": "miniswen"
-    },
-    {
-      "id": "deepseek-v4.1-flash-max-miniswen",
-      "name": "DeepSeek 4.1 Flash",
-      "vendor_id": "deepseek",
-      "effort": "max",
-      "open_weights": true,
       "agent": "miniswen"
     },
     {
@@ -217,22 +188,6 @@
           "tokens": 243727,
           "cost_usd": 0.760287
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 174,
-          "steps": 10,
-          "tokens": 90276,
-          "cost_usd": 0.476603
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 449,
-          "steps": 14,
-          "tokens": 233786,
-          "cost_usd": 1.193236
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.1,
           "run_count": 3,
@@ -248,14 +203,6 @@
           "steps": 20,
           "tokens": 462646,
           "cost_usd": 1.338889
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 397,
-          "steps": 15,
-          "tokens": 266393,
-          "cost_usd": 0.249996
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.07,
@@ -280,14 +227,6 @@
           "steps": 50,
           "tokens": 3314481,
           "cost_usd": 2.54961
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 755,
-          "steps": 60,
-          "tokens": 3644343,
-          "cost_usd": 0.249868
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.1,
@@ -381,22 +320,6 @@
           "tokens": 173487,
           "cost_usd": 0.396413
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 146,
-          "steps": 11,
-          "tokens": 128303,
-          "cost_usd": 0.583845
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 403,
-          "steps": 14,
-          "tokens": 238962,
-          "cost_usd": 1.091344
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.1,
           "run_count": 3,
@@ -412,14 +335,6 @@
           "steps": 14,
           "tokens": 179348,
           "cost_usd": 0.477909
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 271,
-          "steps": 13,
-          "tokens": 221798,
-          "cost_usd": 0.213033
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -444,14 +359,6 @@
           "steps": 37,
           "tokens": 1375756,
           "cost_usd": 1.098955
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 443,
-          "steps": 54,
-          "tokens": 2182817,
-          "cost_usd": 0.117705
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.7,
@@ -547,22 +454,6 @@
           "tokens": 616990,
           "cost_usd": 1.413716
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 196,
-          "steps": 11,
-          "tokens": 157979,
-          "cost_usd": 0.687612
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 385,
-          "steps": 15,
-          "tokens": 385511,
-          "cost_usd": 1.54487
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -578,14 +469,6 @@
           "steps": 14,
           "tokens": 365627,
           "cost_usd": 0.819426
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 384,
-          "steps": 15,
-          "tokens": 368945,
-          "cost_usd": 0.256014
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -610,14 +493,6 @@
           "steps": 48,
           "tokens": 3388929,
           "cost_usd": 2.530471
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.7,
-          "run_count": 3,
-          "duration_seconds": 770,
-          "steps": 53,
-          "tokens": 4124306,
-          "cost_usd": 0.237863
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 1.0,
@@ -713,22 +588,6 @@
           "tokens": 126625,
           "cost_usd": 0.598217
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 203,
-          "steps": 11,
-          "tokens": 116774,
-          "cost_usd": 0.626906
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 406,
-          "steps": 16,
-          "tokens": 322455,
-          "cost_usd": 1.51735
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -744,14 +603,6 @@
           "steps": 25,
           "tokens": 710257,
           "cost_usd": 1.469097
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 378,
-          "steps": 14,
-          "tokens": 235683,
-          "cost_usd": 0.235969
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -776,14 +627,6 @@
           "steps": 36,
           "tokens": 2107782,
           "cost_usd": 1.800688
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 1256,
-          "steps": 84,
-          "tokens": 6636561,
-          "cost_usd": 0.411532
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 1.0,
@@ -878,22 +721,6 @@
           "tokens": 188180,
           "cost_usd": 0.40955
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 116,
-          "steps": 10,
-          "tokens": 87714,
-          "cost_usd": 0.40859
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 213,
-          "steps": 11,
-          "tokens": 148010,
-          "cost_usd": 0.734459
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.07,
           "run_count": 3,
@@ -909,14 +736,6 @@
           "steps": 17,
           "tokens": 312453,
           "cost_usd": 0.753031
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 210,
-          "steps": 13,
-          "tokens": 188588,
-          "cost_usd": 0.150757
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.1,
@@ -941,14 +760,6 @@
           "steps": 28,
           "tokens": 1104701,
           "cost_usd": 0.865791
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 304,
-          "steps": 39,
-          "tokens": 1567510,
-          "cost_usd": 0.107745
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.1,
@@ -1043,22 +854,6 @@
           "tokens": 149665,
           "cost_usd": 0.43375
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 200,
-          "steps": 10,
-          "tokens": 111921,
-          "cost_usd": 0.598462
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.4,
-          "run_count": 3,
-          "duration_seconds": 322,
-          "steps": 14,
-          "tokens": 246596,
-          "cost_usd": 1.179487
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -1074,14 +869,6 @@
           "steps": 24,
           "tokens": 615002,
           "cost_usd": 1.177607
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.7,
-          "run_count": 3,
-          "duration_seconds": 327,
-          "steps": 15,
-          "tokens": 277582,
-          "cost_usd": 0.224204
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.1,
@@ -1106,14 +893,6 @@
           "steps": 38,
           "tokens": 2154457,
           "cost_usd": 1.750606
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 662,
-          "steps": 56,
-          "tokens": 3040638,
-          "cost_usd": 0.174053
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.7,
@@ -1208,22 +987,6 @@
           "tokens": 203806,
           "cost_usd": 0.609655
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 150,
-          "steps": 10,
-          "tokens": 108727,
-          "cost_usd": 0.496138
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 252,
-          "steps": 13,
-          "tokens": 216873,
-          "cost_usd": 0.942562
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -1239,14 +1002,6 @@
           "steps": 18,
           "tokens": 376242,
           "cost_usd": 0.762402
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 274,
-          "steps": 15,
-          "tokens": 280220,
-          "cost_usd": 0.207913
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -1271,14 +1026,6 @@
           "steps": 36,
           "tokens": 1521952,
           "cost_usd": 1.306079
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 592,
-          "steps": 69,
-          "tokens": 4221872,
-          "cost_usd": 0.226771
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 1.0,
@@ -1375,22 +1122,6 @@
           "tokens": 658348,
           "cost_usd": 1.988276
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.7,
-          "run_count": 3,
-          "duration_seconds": 345,
-          "steps": 18,
-          "tokens": 362321,
-          "cost_usd": 1.262108
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 479,
-          "steps": 20,
-          "tokens": 547743,
-          "cost_usd": 2.004892
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -1406,14 +1137,6 @@
           "steps": 34,
           "tokens": 1872252,
           "cost_usd": 3.317272
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 634,
-          "steps": 22,
-          "tokens": 712929,
-          "cost_usd": 0.401868
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.4,
@@ -1438,14 +1161,6 @@
           "steps": 67,
           "tokens": 7196642,
           "cost_usd": 4.662401
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.67,
-          "run_count": 3,
-          "duration_seconds": 1421,
-          "steps": 108,
-          "tokens": 10813622,
-          "cost_usd": 0.457331
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.33,
@@ -1540,22 +1255,6 @@
           "tokens": 136308,
           "cost_usd": 0.348885
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 280,
-          "steps": 12,
-          "tokens": 155025,
-          "cost_usd": 0.713935
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 424,
-          "steps": 14,
-          "tokens": 250311,
-          "cost_usd": 1.156531
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -1571,14 +1270,6 @@
           "steps": 16,
           "tokens": 251447,
           "cost_usd": 0.561513
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 469,
-          "steps": 16,
-          "tokens": 312471,
-          "cost_usd": 0.248575
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.1,
@@ -1603,14 +1294,6 @@
           "steps": 34,
           "tokens": 1328139,
           "cost_usd": 1.199233
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 1495,
-          "steps": 53,
-          "tokens": 2435970,
-          "cost_usd": 0.168263
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.4,
@@ -1704,22 +1387,6 @@
           "tokens": 346291,
           "cost_usd": 0.713201
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 150,
-          "steps": 12,
-          "tokens": 165234,
-          "cost_usd": 0.621786
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 250,
-          "steps": 14,
-          "tokens": 265870,
-          "cost_usd": 1.037573
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -1735,14 +1402,6 @@
           "steps": 14,
           "tokens": 237233,
           "cost_usd": 0.587465
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 252,
-          "steps": 15,
-          "tokens": 284044,
-          "cost_usd": 0.195359
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -1767,14 +1426,6 @@
           "steps": 36,
           "tokens": 1651152,
           "cost_usd": 1.344683
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 686,
-          "steps": 67,
-          "tokens": 3418636,
-          "cost_usd": 0.183557
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.7,
@@ -1869,22 +1520,6 @@
           "tokens": 173673,
           "cost_usd": 0.477496
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 158,
-          "steps": 10,
-          "tokens": 140949,
-          "cost_usd": 0.59721
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 361,
-          "steps": 13,
-          "tokens": 261104,
-          "cost_usd": 1.217084
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -1900,14 +1535,6 @@
           "steps": 20,
           "tokens": 449139,
           "cost_usd": 0.988704
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 327,
-          "steps": 15,
-          "tokens": 291426,
-          "cost_usd": 0.232838
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -1932,14 +1559,6 @@
           "steps": 43,
           "tokens": 2463044,
           "cost_usd": 1.735465
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 582,
-          "steps": 59,
-          "tokens": 3435427,
-          "cost_usd": 0.19817
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 1.0,
@@ -2034,22 +1653,6 @@
           "tokens": 380905,
           "cost_usd": 0.892333
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.55,
-          "run_count": 3,
-          "duration_seconds": 119,
-          "steps": 11,
-          "tokens": 106253,
-          "cost_usd": 0.458014
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.55,
-          "run_count": 3,
-          "duration_seconds": 161,
-          "steps": 13,
-          "tokens": 177984,
-          "cost_usd": 0.729505
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.55,
           "run_count": 3,
@@ -2065,14 +1668,6 @@
           "steps": 22,
           "tokens": 485768,
           "cost_usd": 0.880636
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.55,
-          "run_count": 3,
-          "duration_seconds": 218,
-          "steps": 14,
-          "tokens": 182152,
-          "cost_usd": 0.130769
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.55,
@@ -2097,14 +1692,6 @@
           "steps": 44,
           "tokens": 2226721,
           "cost_usd": 1.655645
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.85,
-          "run_count": 3,
-          "duration_seconds": 787,
-          "steps": 71,
-          "tokens": 4735434,
-          "cost_usd": 0.249665
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.55,
@@ -2200,22 +1787,6 @@
           "tokens": 161980,
           "cost_usd": 0.40139
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 168,
-          "steps": 10,
-          "tokens": 79441,
-          "cost_usd": 0.359737
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 176,
-          "steps": 13,
-          "tokens": 168262,
-          "cost_usd": 0.696592
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.1,
           "run_count": 3,
@@ -2231,14 +1802,6 @@
           "steps": 14,
           "tokens": 208694,
           "cost_usd": 0.508987
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 162,
-          "steps": 13,
-          "tokens": 160389,
-          "cost_usd": 0.125548
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.1,
@@ -2263,14 +1826,6 @@
           "steps": 38,
           "tokens": 1553147,
           "cost_usd": 1.215895
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 544,
-          "steps": 51,
-          "tokens": 2226395,
-          "cost_usd": 0.154135
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.1,
@@ -2364,22 +1919,6 @@
           "tokens": 327295,
           "cost_usd": 0.933117
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.7,
-          "run_count": 3,
-          "duration_seconds": 226,
-          "steps": 15,
-          "tokens": 238696,
-          "cost_usd": 0.862038
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 470,
-          "steps": 19,
-          "tokens": 509822,
-          "cost_usd": 1.858085
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.1,
           "run_count": 3,
@@ -2395,14 +1934,6 @@
           "steps": 26,
           "tokens": 822045,
           "cost_usd": 1.439685
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 428,
-          "steps": 21,
-          "tokens": 561017,
-          "cost_usd": 0.329176
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.7,
@@ -2427,14 +1958,6 @@
           "steps": 65,
           "tokens": 5596785,
           "cost_usd": 3.872992
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.7,
-          "run_count": 3,
-          "duration_seconds": 1823,
-          "steps": 114,
-          "tokens": 13137270,
-          "cost_usd": 0.549822
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.1,
@@ -2529,22 +2052,6 @@
           "tokens": 261840,
           "cost_usd": 0.688657
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 146,
-          "steps": 11,
-          "tokens": 111199,
-          "cost_usd": 0.506141
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 280,
-          "steps": 14,
-          "tokens": 241601,
-          "cost_usd": 1.060358
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -2560,14 +2067,6 @@
           "steps": 21,
           "tokens": 594732,
           "cost_usd": 1.193844
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 309,
-          "steps": 15,
-          "tokens": 274356,
-          "cost_usd": 0.212753
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -2592,14 +2091,6 @@
           "steps": 53,
           "tokens": 3544607,
           "cost_usd": 2.462812
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 1208,
-          "steps": 100,
-          "tokens": 8913284,
-          "cost_usd": 0.397478
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.67,
@@ -2694,22 +2185,6 @@
           "tokens": 777943,
           "cost_usd": 2.000224
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 267,
-          "steps": 14,
-          "tokens": 265006,
-          "cost_usd": 1.058145
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 456,
-          "steps": 15,
-          "tokens": 467871,
-          "cost_usd": 1.894637
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -2725,14 +2200,6 @@
           "steps": 22,
           "tokens": 840429,
           "cost_usd": 1.527971
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 483,
-          "steps": 15,
-          "tokens": 413139,
-          "cost_usd": 0.316165
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -2757,14 +2224,6 @@
           "steps": 48,
           "tokens": 4192223,
           "cost_usd": 3.078668
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.7,
-          "run_count": 3,
-          "duration_seconds": 1791,
-          "steps": 113,
-          "tokens": 12745052,
-          "cost_usd": 0.469922
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 1.0,
@@ -2858,22 +2317,6 @@
           "tokens": 205751,
           "cost_usd": 0.788883
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 253,
-          "steps": 14,
-          "tokens": 198535,
-          "cost_usd": 0.810593
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 540,
-          "steps": 20,
-          "tokens": 520451,
-          "cost_usd": 1.896248
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.1,
           "run_count": 3,
@@ -2889,14 +2332,6 @@
           "steps": 19,
           "tokens": 555728,
           "cost_usd": 1.123414
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.1,
-          "run_count": 3,
-          "duration_seconds": 504,
-          "steps": 18,
-          "tokens": 396036,
-          "cost_usd": 0.293352
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.1,
@@ -2921,14 +2356,6 @@
           "steps": 49,
           "tokens": 3276637,
           "cost_usd": 2.269031
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 988,
-          "steps": 91,
-          "tokens": 7607504,
-          "cost_usd": 0.342292
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 1.0,
@@ -3022,22 +2449,6 @@
           "tokens": 767523,
           "cost_usd": 1.470137
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 270,
-          "steps": 17,
-          "tokens": 309963,
-          "cost_usd": 1.037594
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 412,
-          "steps": 18,
-          "tokens": 458896,
-          "cost_usd": 1.686898
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -3053,14 +2464,6 @@
           "steps": 23,
           "tokens": 1127628,
           "cost_usd": 1.639451
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 418,
-          "steps": 19,
-          "tokens": 514084,
-          "cost_usd": 0.30783
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -3085,14 +2488,6 @@
           "steps": 70,
           "tokens": 6959711,
           "cost_usd": 4.614188
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 1264,
-          "steps": 98,
-          "tokens": 8713759,
-          "cost_usd": 0.312699
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 1.0,
@@ -3188,22 +2583,6 @@
           "tokens": 416638,
           "cost_usd": 0.842764
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 192,
-          "steps": 14,
-          "tokens": 200316,
-          "cost_usd": 0.754099
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 335,
-          "steps": 18,
-          "tokens": 420945,
-          "cost_usd": 1.430887
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -3219,14 +2598,6 @@
           "steps": 23,
           "tokens": 487456,
           "cost_usd": 0.791706
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 352,
-          "steps": 18,
-          "tokens": 445145,
-          "cost_usd": 0.263337
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -3251,14 +2622,6 @@
           "steps": 62,
           "tokens": 4892498,
           "cost_usd": 3.138333
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 1158,
-          "steps": 69,
-          "tokens": 4681916,
-          "cost_usd": 0.231742
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 1.0,
@@ -3354,22 +2717,6 @@
           "tokens": 8392346,
           "cost_usd": 7.265967
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 660,
-          "steps": 28,
-          "tokens": 1019608,
-          "cost_usd": 2.745802
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 896,
-          "steps": 31,
-          "tokens": 1414783,
-          "cost_usd": 3.630983
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.7,
           "run_count": 3,
@@ -3385,14 +2732,6 @@
           "steps": 62,
           "tokens": 5283255,
           "cost_usd": 4.83241
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 886,
-          "steps": 36,
-          "tokens": 1776440,
-          "cost_usd": 0.683017
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.47,
@@ -3417,14 +2756,6 @@
           "steps": 107,
           "tokens": 17847481,
           "cost_usd": 9.953761
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.57,
-          "run_count": 3,
-          "duration_seconds": 2848,
-          "steps": 252,
-          "tokens": 60365974,
-          "cost_usd": 1.770889
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
@@ -3520,22 +2851,6 @@
           "tokens": 2040585,
           "cost_usd": 3.955125
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.33,
-          "run_count": 3,
-          "duration_seconds": 694,
-          "steps": 23,
-          "tokens": 762778,
-          "cost_usd": 2.508223
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.33,
-          "run_count": 3,
-          "duration_seconds": 1292,
-          "steps": 22,
-          "tokens": 929085,
-          "cost_usd": 3.504031
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.0,
           "run_count": 3,
@@ -3551,14 +2866,6 @@
           "steps": 48,
           "tokens": 3325204,
           "cost_usd": 4.082279
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.67,
-          "run_count": 3,
-          "duration_seconds": 1139,
-          "steps": 31,
-          "tokens": 1516577,
-          "cost_usd": 0.724723
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.0,
@@ -3583,14 +2890,6 @@
           "steps": 106,
           "tokens": 14432433,
           "cost_usd": 8.408428
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 3805,
-          "steps": 216,
-          "tokens": 42051467,
-          "cost_usd": 1.317801
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.23,
@@ -3686,22 +2985,6 @@
           "tokens": 630399,
           "cost_usd": 1.317842
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.7,
-          "run_count": 3,
-          "duration_seconds": 258,
-          "steps": 20,
-          "tokens": 449841,
-          "cost_usd": 1.317372
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.7,
-          "run_count": 3,
-          "duration_seconds": 396,
-          "steps": 22,
-          "tokens": 660356,
-          "cost_usd": 1.869701
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.7,
           "run_count": 3,
@@ -3717,14 +3000,6 @@
           "steps": 31,
           "tokens": 1584405,
           "cost_usd": 2.235448
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.7,
-          "run_count": 3,
-          "duration_seconds": 472,
-          "steps": 24,
-          "tokens": 826497,
-          "cost_usd": 0.38949
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.47,
@@ -3749,14 +3024,6 @@
           "steps": 81,
           "tokens": 9090165,
           "cost_usd": 5.747349
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.8,
-          "run_count": 3,
-          "duration_seconds": 1340,
-          "steps": 132,
-          "tokens": 15399420,
-          "cost_usd": 0.56797
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.7,
@@ -3852,22 +3119,6 @@
           "tokens": 2526066,
           "cost_usd": 3.496003
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.5,
-          "run_count": 3,
-          "duration_seconds": 390,
-          "steps": 19,
-          "tokens": 491851,
-          "cost_usd": 1.563917
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.67,
-          "run_count": 3,
-          "duration_seconds": 545,
-          "steps": 27,
-          "tokens": 1383797,
-          "cost_usd": 3.418697
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.5,
           "run_count": 3,
@@ -3883,14 +3134,6 @@
           "steps": 45,
           "tokens": 3002072,
           "cost_usd": 3.354709
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.5,
-          "run_count": 3,
-          "duration_seconds": 699,
-          "steps": 27,
-          "tokens": 1208298,
-          "cost_usd": 0.520395
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.5,
@@ -3915,14 +3158,6 @@
           "steps": 115,
           "tokens": 15196293,
           "cost_usd": 8.506035
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.67,
-          "run_count": 3,
-          "duration_seconds": 2679,
-          "steps": 228,
-          "tokens": 47111604,
-          "cost_usd": 1.224825
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.5,
@@ -4018,22 +3253,6 @@
           "tokens": 909170,
           "cost_usd": 1.559892
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.33,
-          "run_count": 3,
-          "duration_seconds": 367,
-          "steps": 21,
-          "tokens": 491186,
-          "cost_usd": 1.413685
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.33,
-          "run_count": 3,
-          "duration_seconds": 532,
-          "steps": 22,
-          "tokens": 742907,
-          "cost_usd": 2.103251
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.67,
           "run_count": 3,
@@ -4049,14 +3268,6 @@
           "steps": 40,
           "tokens": 2092098,
           "cost_usd": 2.709596
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.67,
-          "run_count": 3,
-          "duration_seconds": 635,
-          "steps": 23,
-          "tokens": 727536,
-          "cost_usd": 0.35538
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.67,
@@ -4081,14 +3292,6 @@
           "steps": 96,
           "tokens": 11501244,
           "cost_usd": 6.560052
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.67,
-          "run_count": 3,
-          "duration_seconds": 1530,
-          "steps": 125,
-          "tokens": 15536677,
-          "cost_usd": 0.50757
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.23,
@@ -4183,22 +3386,6 @@
           "tokens": 2457535,
           "cost_usd": 4.159794
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 647,
-          "steps": 23,
-          "tokens": 688105,
-          "cost_usd": 2.108943
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 971,
-          "steps": 30,
-          "tokens": 1455314,
-          "cost_usd": 3.670876
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -4214,14 +3401,6 @@
           "steps": 52,
           "tokens": 3735342,
           "cost_usd": 4.345384
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 1051,
-          "steps": 30,
-          "tokens": 1266660,
-          "cost_usd": 0.620852
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.33,
@@ -4246,14 +3425,6 @@
           "steps": 81,
           "tokens": 10107218,
           "cost_usd": 6.123946
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.33,
-          "run_count": 3,
-          "duration_seconds": 3076,
-          "steps": 237,
-          "tokens": 40993279,
-          "cost_usd": 1.276672
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.33,
@@ -4349,22 +3520,6 @@
           "tokens": 1915494,
           "cost_usd": 2.709447
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 450,
-          "steps": 22,
-          "tokens": 613945,
-          "cost_usd": 1.77264
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 636,
-          "steps": 26,
-          "tokens": 1023990,
-          "cost_usd": 2.709017
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -4380,14 +3535,6 @@
           "steps": 34,
           "tokens": 2047021,
           "cost_usd": 2.546774
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 738,
-          "steps": 26,
-          "tokens": 1005648,
-          "cost_usd": 0.432462
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.8,
@@ -4412,14 +3559,6 @@
           "steps": 103,
           "tokens": 13292615,
           "cost_usd": 7.941249
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.7,
-          "run_count": 3,
-          "duration_seconds": 2312,
-          "steps": 163,
-          "tokens": 22041967,
-          "cost_usd": 0.743183
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 1.0,
@@ -4514,22 +3653,6 @@
           "tokens": 2761688,
           "cost_usd": 3.87931
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 519,
-          "steps": 25,
-          "tokens": 796807,
-          "cost_usd": 2.119138
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 758,
-          "steps": 28,
-          "tokens": 1515644,
-          "cost_usd": 3.648467
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.33,
           "run_count": 3,
@@ -4545,14 +3668,6 @@
           "steps": 63,
           "tokens": 5160119,
           "cost_usd": 5.073769
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 848,
-          "steps": 32,
-          "tokens": 1599922,
-          "cost_usd": 0.612338
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.67,
@@ -4577,14 +3692,6 @@
           "steps": 94,
           "tokens": 12965811,
           "cost_usd": 7.574557
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 3227,
-          "steps": 223,
-          "tokens": 49327313,
-          "cost_usd": 1.54147
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
@@ -4680,22 +3787,6 @@
           "tokens": 2305011,
           "cost_usd": 3.567523
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.67,
-          "run_count": 3,
-          "duration_seconds": 713,
-          "steps": 23,
-          "tokens": 695344,
-          "cost_usd": 2.071181
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 912,
-          "steps": 26,
-          "tokens": 1116968,
-          "cost_usd": 3.165068
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.33,
           "run_count": 3,
@@ -4711,14 +3802,6 @@
           "steps": 40,
           "tokens": 2184378,
           "cost_usd": 2.77739
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 1400,
-          "steps": 35,
-          "tokens": 1683817,
-          "cost_usd": 0.64425
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -4743,14 +3826,6 @@
           "steps": 135,
           "tokens": 22581549,
           "cost_usd": 12.468491
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 3462,
-          "steps": 245,
-          "tokens": 54622406,
-          "cost_usd": 1.557557
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
@@ -4848,22 +3923,6 @@
           "tokens": 12098139,
           "cost_usd": 12.942948
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 1178,
-          "steps": 39,
-          "tokens": 1981388,
-          "cost_usd": 4.917854
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 1169,
-          "steps": 39,
-          "tokens": 2414162,
-          "cost_usd": 5.749437
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.0,
           "run_count": 1,
@@ -4879,14 +3938,6 @@
           "steps": 71,
           "tokens": 6863569,
           "cost_usd": 6.578541
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 1587,
-          "steps": 46,
-          "tokens": 3188573,
-          "cost_usd": 1.207614
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.0,
@@ -4911,14 +3962,6 @@
           "steps": 119,
           "tokens": 19406439,
           "cost_usd": 11.017943
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 4457,
-          "steps": 320,
-          "tokens": 84668199,
-          "cost_usd": 1.674969
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
@@ -5014,22 +4057,6 @@
           "tokens": 1385805,
           "cost_usd": 3.11362
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.67,
-          "run_count": 3,
-          "duration_seconds": 464,
-          "steps": 20,
-          "tokens": 486180,
-          "cost_usd": 1.74268
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 697,
-          "steps": 22,
-          "tokens": 705138,
-          "cost_usd": 2.490978
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -5045,14 +4072,6 @@
           "steps": 36,
           "tokens": 1966961,
           "cost_usd": 2.834461
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 640,
-          "steps": 21,
-          "tokens": 671330,
-          "cost_usd": 0.435475
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -5077,14 +4096,6 @@
           "steps": 84,
           "tokens": 9914424,
           "cost_usd": 6.088591
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 3002,
-          "steps": 217,
-          "tokens": 47253211,
-          "cost_usd": 1.283306
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.33,
@@ -5180,22 +4191,6 @@
           "tokens": 1143911,
           "cost_usd": 2.093357
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 413,
-          "steps": 17,
-          "tokens": 339983,
-          "cost_usd": 1.169622
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 505,
-          "steps": 20,
-          "tokens": 534930,
-          "cost_usd": 1.837907
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -5211,14 +4206,6 @@
           "steps": 43,
           "tokens": 2340930,
           "cost_usd": 3.297753
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 652,
-          "steps": 24,
-          "tokens": 769229,
-          "cost_usd": 0.380463
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -5243,14 +4230,6 @@
           "steps": 101,
           "tokens": 12810210,
           "cost_usd": 7.608197
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 3552,
-          "steps": 192,
-          "tokens": 31903208,
-          "cost_usd": 1.023369
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
@@ -5345,22 +4324,6 @@
           "tokens": 41425397,
           "cost_usd": 29.101979
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 1624,
-          "steps": 64,
-          "tokens": 6269393,
-          "cost_usd": 10.910176
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 2438,
-          "steps": 74,
-          "tokens": 8447281,
-          "cost_usd": 14.129314
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.67,
           "run_count": 3,
@@ -5376,14 +4339,6 @@
           "steps": 113,
           "tokens": 18882314,
           "cost_usd": 16.205544
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 1937,
-          "steps": 75,
-          "tokens": 8453007,
-          "cost_usd": 2.055993
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.0,
@@ -5408,14 +4363,6 @@
           "steps": 174,
           "tokens": 39150115,
           "cost_usd": 21.263383
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 5172,
-          "steps": 295,
-          "tokens": 76887862,
-          "cost_usd": 2.113373
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
@@ -5510,22 +4457,6 @@
           "tokens": 1856561,
           "cost_usd": 2.665241
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 279,
-          "steps": 15,
-          "tokens": 303488,
-          "cost_usd": 1.142026
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 566,
-          "steps": 18,
-          "tokens": 580363,
-          "cost_usd": 2.075532
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -5541,14 +4472,6 @@
           "steps": 32,
           "tokens": 1761788,
           "cost_usd": 2.34491
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.67,
-          "run_count": 3,
-          "duration_seconds": 664,
-          "steps": 22,
-          "tokens": 740532,
-          "cost_usd": 0.411743
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -5573,14 +4496,6 @@
           "steps": 84,
           "tokens": 10107923,
           "cost_usd": 6.051882
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.33,
-          "run_count": 3,
-          "duration_seconds": 1255,
-          "steps": 150,
-          "tokens": 20311448,
-          "cost_usd": 0.678701
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.67,
@@ -5676,22 +4591,6 @@
           "tokens": 1156290,
           "cost_usd": 2.408682
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.5,
-          "run_count": 3,
-          "duration_seconds": 404,
-          "steps": 17,
-          "tokens": 378007,
-          "cost_usd": 1.41185
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.83,
-          "run_count": 3,
-          "duration_seconds": 594,
-          "steps": 19,
-          "tokens": 586370,
-          "cost_usd": 2.202316
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -5707,14 +4606,6 @@
           "steps": 37,
           "tokens": 2207451,
           "cost_usd": 2.78024
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.67,
-          "run_count": 3,
-          "duration_seconds": 897,
-          "steps": 25,
-          "tokens": 974485,
-          "cost_usd": 0.492803
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -5739,14 +4630,6 @@
           "steps": 81,
           "tokens": 10330025,
           "cost_usd": 6.284593
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.83,
-          "run_count": 3,
-          "duration_seconds": 2907,
-          "steps": 247,
-          "tokens": 47413450,
-          "cost_usd": 1.159498
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.67,
@@ -5842,22 +4725,6 @@
           "tokens": 1293852,
           "cost_usd": 2.453666
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 465,
-          "steps": 22,
-          "tokens": 596381,
-          "cost_usd": 1.861101
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 738,
-          "steps": 21,
-          "tokens": 835960,
-          "cost_usd": 2.666329
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -5873,14 +4740,6 @@
           "steps": 46,
           "tokens": 3527519,
           "cost_usd": 3.791345
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 1.0,
-          "run_count": 3,
-          "duration_seconds": 818,
-          "steps": 32,
-          "tokens": 1409459,
-          "cost_usd": 0.59616
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -5905,14 +4764,6 @@
           "steps": 84,
           "tokens": 10926297,
           "cost_usd": 6.443439
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 3055,
-          "steps": 163,
-          "tokens": 23225657,
-          "cost_usd": 0.684295
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
@@ -6008,22 +4859,6 @@
           "tokens": 1994638,
           "cost_usd": 3.32702
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.7,
-          "run_count": 3,
-          "duration_seconds": 494,
-          "steps": 20,
-          "tokens": 496726,
-          "cost_usd": 1.646662
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.7,
-          "run_count": 3,
-          "duration_seconds": 679,
-          "steps": 21,
-          "tokens": 667447,
-          "cost_usd": 2.264938
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.7,
           "run_count": 3,
@@ -6039,14 +4874,6 @@
           "steps": 47,
           "tokens": 2955834,
           "cost_usd": 4.091008
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.7,
-          "run_count": 3,
-          "duration_seconds": 865,
-          "steps": 23,
-          "tokens": 750707,
-          "cost_usd": 0.432413
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.7,
@@ -6071,14 +4898,6 @@
           "steps": 83,
           "tokens": 10290155,
           "cost_usd": 6.160231
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 3121,
-          "steps": 286,
-          "tokens": 70523518,
-          "cost_usd": 1.793481
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
@@ -6174,22 +4993,6 @@
           "tokens": 8860786,
           "cost_usd": 9.130639
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 612,
-          "steps": 27,
-          "tokens": 1086221,
-          "cost_usd": 3.039903
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 802,
-          "steps": 30,
-          "tokens": 1328380,
-          "cost_usd": 3.647237
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.0,
           "run_count": 3,
@@ -6205,14 +5008,6 @@
           "steps": 45,
           "tokens": 2909903,
           "cost_usd": 3.556347
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 1088,
-          "steps": 33,
-          "tokens": 1580208,
-          "cost_usd": 0.783366
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.0,
@@ -6237,14 +5032,6 @@
           "steps": 95,
           "tokens": 14301087,
           "cost_usd": 8.442977
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 4520,
-          "steps": 346,
-          "tokens": 94042089,
-          "cost_usd": 2.723512
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
@@ -6340,22 +5127,6 @@
           "tokens": 2916247,
           "cost_usd": 4.427096
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 653,
-          "steps": 24,
-          "tokens": 794833,
-          "cost_usd": 2.479374
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 841,
-          "steps": 24,
-          "tokens": 1084912,
-          "cost_usd": 3.426208
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.0,
           "run_count": 3,
@@ -6371,14 +5142,6 @@
           "steps": 48,
           "tokens": 3057342,
           "cost_usd": 3.499234
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 749,
-          "steps": 26,
-          "tokens": 1137052,
-          "cost_usd": 0.593107
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.0,
@@ -6403,14 +5166,6 @@
           "steps": 99,
           "tokens": 14517774,
           "cost_usd": 8.442362
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 2677,
-          "steps": 228,
-          "tokens": 40631885,
-          "cost_usd": 1.229088
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
@@ -6506,22 +5261,6 @@
           "tokens": 1410014,
           "cost_usd": 2.851221
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 565,
-          "steps": 22,
-          "tokens": 585928,
-          "cost_usd": 1.867157
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 583,
-          "steps": 22,
-          "tokens": 821147,
-          "cost_usd": 2.534015
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.0,
           "run_count": 3,
@@ -6537,14 +5276,6 @@
           "steps": 39,
           "tokens": 2063349,
           "cost_usd": 2.743897
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 661,
-          "steps": 28,
-          "tokens": 1045902,
-          "cost_usd": 0.51358
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.0,
@@ -6569,14 +5300,6 @@
           "steps": 85,
           "tokens": 10673872,
           "cost_usd": 6.617346
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 3002,
-          "steps": 246,
-          "tokens": 51382024,
-          "cost_usd": 1.729781
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
@@ -6672,22 +5395,6 @@
           "tokens": 6208791,
           "cost_usd": 11.347915
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.59,
-          "run_count": 3,
-          "duration_seconds": 1513,
-          "steps": 66,
-          "tokens": 1579934,
-          "cost_usd": 5.561135
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.92,
-          "run_count": 3,
-          "duration_seconds": 3036,
-          "steps": 121,
-          "tokens": 4776593,
-          "cost_usd": 13.696206
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.84,
           "run_count": 3,
@@ -6703,14 +5410,6 @@
           "steps": 160,
           "tokens": 8694411,
           "cost_usd": 12.157699
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.85,
-          "run_count": 3,
-          "duration_seconds": 3631,
-          "steps": 147,
-          "tokens": 6310426,
-          "cost_usd": 2.807045
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.58,
@@ -6735,14 +5434,6 @@
           "steps": 386,
           "tokens": 46077583,
           "cost_usd": 30.260315
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 7694,
-          "steps": 786,
-          "tokens": 118888821,
-          "cost_usd": 1.858988
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
@@ -6836,22 +5527,6 @@
           "tokens": 10216676,
           "cost_usd": 12.380665
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 1108,
-          "steps": 42,
-          "tokens": 1899813,
-          "cost_usd": 4.250286
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 1535,
-          "steps": 45,
-          "tokens": 2982018,
-          "cost_usd": 6.402566
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.0,
           "run_count": 2,
@@ -6867,14 +5542,6 @@
           "steps": 134,
           "tokens": 12175042,
           "cost_usd": 11.111927
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.2,
-          "run_count": 3,
-          "duration_seconds": 2018,
-          "steps": 59,
-          "tokens": 3075079,
-          "cost_usd": 1.269317
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.2,
@@ -6899,14 +5566,6 @@
           "steps": 151,
           "tokens": 25289534,
           "cost_usd": 14.246261
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.2,
-          "run_count": 3,
-          "duration_seconds": 8607,
-          "steps": 465,
-          "tokens": 116904079,
-          "cost_usd": 2.044612
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
@@ -7005,22 +5664,6 @@
           "tokens": 5382272,
           "cost_usd": 18.11424
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.51,
-          "run_count": 2,
-          "duration_seconds": 2090,
-          "steps": 105,
-          "tokens": 1814412,
-          "cost_usd": 9.311088
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.48,
-          "run_count": 2,
-          "duration_seconds": 4410,
-          "steps": 127,
-          "tokens": 3289916,
-          "cost_usd": 16.203068
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.0,
           "run_count": 2,
@@ -7036,14 +5679,6 @@
           "steps": 172,
           "tokens": 5801698,
           "cost_usd": 13.059808
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.52,
-          "run_count": 2,
-          "duration_seconds": 4201,
-          "steps": 133,
-          "tokens": 3570302,
-          "cost_usd": 3.198162
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.47,
@@ -7068,14 +5703,6 @@
           "steps": 306,
           "tokens": 26724446,
           "cost_usd": 21.689951
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.32,
-          "run_count": 2,
-          "duration_seconds": 14419,
-          "steps": 655,
-          "tokens": 79403114,
-          "cost_usd": 2.807348
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.39,
@@ -7171,22 +5798,6 @@
           "tokens": 6622804,
           "cost_usd": 13.522461
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 2613,
-          "steps": 94,
-          "tokens": 2549854,
-          "cost_usd": 9.031312
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.6,
-          "run_count": 3,
-          "duration_seconds": 4508,
-          "steps": 115,
-          "tokens": 4493230,
-          "cost_usd": 14.9449
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.6,
           "run_count": 3,
@@ -7202,14 +5813,6 @@
           "steps": 125,
           "tokens": 5796170,
           "cost_usd": 10.902654
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.93,
-          "run_count": 3,
-          "duration_seconds": 3990,
-          "steps": 118,
-          "tokens": 4542092,
-          "cost_usd": 2.609312
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.3,
@@ -7234,14 +5837,6 @@
           "steps": 282,
           "tokens": 30505142,
           "cost_usd": 20.646128
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 2750,
-          "steps": 322,
-          "tokens": 32151352,
-          "cost_usd": 0.853183
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
@@ -7336,22 +5931,6 @@
           "tokens": 6610165,
           "cost_usd": 7.966376
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.28,
-          "run_count": 3,
-          "duration_seconds": 3637,
-          "steps": 79,
-          "tokens": 2446079,
-          "cost_usd": 5.977981
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.28,
-          "run_count": 3,
-          "duration_seconds": 4100,
-          "steps": 100,
-          "tokens": 4478603,
-          "cost_usd": 9.914315
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.0,
           "run_count": 2,
@@ -7367,14 +5946,6 @@
           "steps": 172,
           "tokens": 13043402,
           "cost_usd": 11.213706
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.28,
-          "run_count": 3,
-          "duration_seconds": 3419,
-          "steps": 98,
-          "tokens": 4344938,
-          "cost_usd": 1.654795
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.0,
@@ -7399,14 +5970,6 @@
           "steps": 319,
           "tokens": 35435022,
           "cost_usd": 23.084571
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 3,
-          "duration_seconds": 6191,
-          "steps": 322,
-          "tokens": 33593188,
-          "cost_usd": 0.867779
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
@@ -7500,22 +6063,6 @@
           "tokens": 50873735,
           "cost_usd": 40.503722
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.5,
-          "run_count": 2,
-          "duration_seconds": 4238,
-          "steps": 118,
-          "tokens": 5603962,
-          "cost_usd": 11.913604
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.87,
-          "run_count": 2,
-          "duration_seconds": 4811,
-          "steps": 170,
-          "tokens": 10780574,
-          "cost_usd": 22.871373
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.43,
           "run_count": 2,
@@ -7531,14 +6078,6 @@
           "steps": 256,
           "tokens": 21277186,
           "cost_usd": 19.341192
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.87,
-          "run_count": 2,
-          "duration_seconds": 7862,
-          "steps": 168,
-          "tokens": 10466842,
-          "cost_usd": 3.81436
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.0,
@@ -7563,14 +6102,6 @@
           "steps": 178,
           "tokens": 26693385,
           "cost_usd": 15.273708
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 2,
-          "duration_seconds": 9986,
-          "steps": 426,
-          "tokens": 69211958,
-          "cost_usd": 0.983951
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
@@ -7666,22 +6197,6 @@
           "tokens": 80050730,
           "cost_usd": 47.025395
         },
-        "gpt-6-astra-medium-miniswen": {
-          "score": 0.0,
-          "run_count": 2,
-          "duration_seconds": 4630,
-          "steps": 166,
-          "tokens": 22077506,
-          "cost_usd": 32.908134
-        },
-        "gpt-6-astra-xhigh-miniswen": {
-          "score": 0.5,
-          "run_count": 2,
-          "duration_seconds": 4846,
-          "steps": 192,
-          "tokens": 25891686,
-          "cost_usd": 37.0084
-        },
         "gpt-6.2-astra-medium-miniswen": {
           "score": 0.0,
           "run_count": 2,
@@ -7697,14 +6212,6 @@
           "steps": 186,
           "tokens": 23707558,
           "cost_usd": 20.432809
-        },
-        "gpt-6.1-sol-xhigh-miniswen": {
-          "score": 0.0,
-          "run_count": 2,
-          "duration_seconds": 3588,
-          "steps": 132,
-          "tokens": 22493481,
-          "cost_usd": 4.181532
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.5,
@@ -7729,14 +6236,6 @@
           "steps": 215,
           "tokens": 41026598,
           "cost_usd": 21.86715
-        },
-        "deepseek-v4.1-flash-max-miniswen": {
-          "score": 0.0,
-          "run_count": 2,
-          "duration_seconds": 6325,
-          "steps": 480,
-          "tokens": 159093761,
-          "cost_usd": 2.584012
         },
         "deepseek-v4.1-flash-1017-max-miniswen": {
           "score": 0.0,
