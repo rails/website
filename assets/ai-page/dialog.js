@@ -1,5 +1,6 @@
 import { appendText } from './dom.js';
 import {
+  formatConfiguration,
   formatCost,
   formatDuration,
   formatInteger,
@@ -71,7 +72,7 @@ export function createDialog(dialog, vendors, taskTypes, percentiles) {
   function open(item, label, trigger) {
     const { model } = item;
     lastTrigger = trigger;
-    modelLabel.textContent = `${model.name} · ${model.effort} effort · ${vendors.get(model.vendor_id).name}`;
+    modelLabel.textContent = `${model.name} · ${formatConfiguration(model)} · ${vendors.get(model.vendor_id).name}`;
     title.textContent = label;
     summary.textContent = [
       `${item.taskCount} tasks`,

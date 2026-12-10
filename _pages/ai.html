@@ -84,7 +84,7 @@ redirect_from:
               <table class="ai__models__table" data-sortable-table role="table">
                 <thead role="rowgroup">
                   <tr role="row">
-                    <th scope="col" role="columnheader"><button type="button" data-sort-key="model"><span>Model</span></button></th>
+                    <th scope="col" role="columnheader"><button type="button" data-sort-key="model"><span>Model &amp; agent</span></button></th>
                     <th scope="col" role="columnheader" aria-sort="descending"><button type="button" data-sort-key="accuracy"><span>Accuracy</span><small><span class="ai__models__table-mean">Mean </span>task score</small></button></th>
                     <th scope="col" role="columnheader"><button type="button" data-sort-key="speed"><span>Speed</span><small><span class="ai__models__table-mean">Mean </span>task time</small></button></th>
                     <th scope="col" role="columnheader"><button type="button" data-sort-key="tokens"><span>Tokens</span><small><span class="ai__models__table-mean">Mean </span>per run</small></button></th>
@@ -126,9 +126,9 @@ redirect_from:
 
           <div class="ai__methodology">
             <h3>Methodology</h3>
-            <p>We compare models on small tasks in <a href="https://github.com/basecamp/writebook">Writebook</a>, feature tickets in <a href="https://github.com/basecamp/fizzy">Fizzy</a>, and multi-step work in new and existing Rails apps. Every run uses the same <a href="https://github.com/rails/lemans">lemans</a> harness and <a href="https://github.com/rails/lemans/tree/main/lib/miniswen">miniswen</a> agent, with a single bash tool.</p>
+            <p>We use <a href="https://github.com/rails/lemans">lemans</a> to evaluate coding agents on small tasks in <a href="https://github.com/basecamp/writebook">Writebook</a>, feature tickets in <a href="https://github.com/basecamp/fizzy">Fizzy</a>, and multi-step work in new and existing Rails apps.</p>
             <p>Hidden tests score each run from 0.0 to 1.0. A failed required check earns zero; once all required checks pass, optional checks add credit based on their importance. We repeat each task and average its runs first, so every task has equal weight. Accuracy is the average task score as a percentage. Tokens, cost, and speed are averaged across tasks too.</p>
-            <p>Each row shows a model at the listed reasoning effort. Colors compare configurations for each metric within your selected task types: green marks the top 20%, yellow the next 30%, and red the rest. In model details, scores compare configurations on each individual task.</p>
+            <p>Each row lists the model, agent, and reasoning effort. Colors compare configurations for each metric within your selected task types: green marks the top 20%, yellow the next 30%, and red the rest. In model details, scores compare configurations on each individual task.</p>
             <p>Select a result to see task scores and run counts, or explore the open-source <a href="https://github.com/rails/ai-evals">Rails AI evaluation suite</a>.</p>
           </div>
         </div>
