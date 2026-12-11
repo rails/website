@@ -11,6 +11,7 @@ const currencies = [2, 3].map(
 
 export const formatInteger = (value) => integer.format(value);
 export const formatPercentage = (value) => `${value.toFixed(1)}%`;
+export const formatConfiguration = (model) => [model.agent, model.effort].filter(Boolean).join(' · ');
 
 export function formatDuration(value) {
   const seconds = Math.round(value);

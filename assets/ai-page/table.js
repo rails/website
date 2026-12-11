@@ -26,6 +26,8 @@ export function sortModels(models, key, direction) {
     if (bv == null && av != null) return -1;
     if (av != null && bv != null && av !== bv)
       return (av < bv ? -1 : 1) * (direction === 'asc' ? 1 : -1);
+    if (key === 'model' && a.model.agent !== b.model.agent)
+      return a.model.agent.localeCompare(b.model.agent) * (direction === 'asc' ? 1 : -1);
     if (key === 'accuracy' && a.tokensPerRun !== b.tokensPerRun)
       return a.tokensPerRun - b.tokensPerRun;
     return a.model.name.localeCompare(b.model.name) || a.model.id.localeCompare(b.model.id);
@@ -45,7 +47,8 @@ export function createTable(root, vendors, percentiles) {
     button.type = 'button';
     button.dataset.evalDetails = '';
     button.dataset.modelId = model.id;
-    button.setAttribute('aria-label', `View ${model.name} at ${model.effort} effort: ${label}`);
+    const configuration = [model.name, model.effort, model.agent].filter(Boolean).join(', ');
+    button.setAttribute('aria-label', `View ${configuration}: ${label}`);
     return button;
   }
 
@@ -70,8 +73,13 @@ export function createTable(root, vendors, percentiles) {
     const logo = document.createElement('img');
     Object.assign(logo, { src: vendor.logo, alt: vendor.name, width: 24, height: 24 });
     button.append(logo);
-    appendText(button, 'span', model.name);
-    appendText(button, 'span', model.effort, 'ai__model__effort');
+    const label = appendText(button, 'span', model.name, 'ai__model__label');
+    if (model.effort) {
+      label.append(' ');
+      appendText(label, 'span', model.effort, 'ai__model__effort');
+    }
+    label.append(' ');
+    appendText(label, 'span', model.agent, 'ai__model__agent');
     row.append(modelCell);
     for (const column of columns) {
       const value = item[column.property];
