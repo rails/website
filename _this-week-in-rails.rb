@@ -58,7 +58,7 @@ class Contributors
 end
 
 def fetch_merged_prs(start_date, end_date, page)
-  url = "https://api.github.com/search/issues?q=is:pr+repo:rails/rails+merged:#{start_date}..#{end_date}&page=#{page}"
+  url = "https://api.github.com/search/issues?q=is:pr+repo:rails/rails+base:main+merged:#{start_date}..#{end_date}&page=#{page}"
   body = URI.parse(url).open.read
   JSON.parse(body)
 end
