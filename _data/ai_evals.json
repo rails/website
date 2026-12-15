@@ -78,6 +78,20 @@
       "agent": "miniswen"
     },
     {
+      "id": "gpt-6.3-astra-medium-codex",
+      "name": "GPT-6.3 Astra",
+      "vendor_id": "openai",
+      "effort": "medium",
+      "agent": "Codex"
+    },
+    {
+      "id": "gpt-6.3-astra-xhigh-codex",
+      "name": "GPT-6.3 Astra",
+      "vendor_id": "openai",
+      "effort": "xhigh",
+      "agent": "Codex"
+    },
+    {
       "id": "gpt-6.2-sol-xhigh-miniswen",
       "name": "GPT-6.2 Sol",
       "vendor_id": "openai",
@@ -203,6 +217,22 @@
           "steps": 20,
           "tokens": 462646,
           "cost_usd": 1.338889
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.1,
+          "run_count": 3,
+          "duration_seconds": 196,
+          "steps": 16,
+          "tokens": 295083,
+          "cost_usd": 0.36169
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.1,
+          "run_count": 3,
+          "duration_seconds": 530,
+          "steps": 44,
+          "tokens": 2078193,
+          "cost_usd": 1.950767
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.07,
@@ -335,6 +365,22 @@
           "steps": 14,
           "tokens": 179348,
           "cost_usd": 0.477909
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.4,
+          "run_count": 3,
+          "duration_seconds": 351,
+          "steps": 12,
+          "tokens": 211600,
+          "cost_usd": 0.284324
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.4,
+          "run_count": 3,
+          "duration_seconds": 205,
+          "steps": 19,
+          "tokens": 545989,
+          "cost_usd": 0.637476
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -470,6 +516,22 @@
           "tokens": 365627,
           "cost_usd": 0.819426
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 472,
+          "steps": 13,
+          "tokens": 284020,
+          "cost_usd": 0.375853
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 348,
+          "steps": 40,
+          "tokens": 2029092,
+          "cost_usd": 1.603322
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -604,6 +666,22 @@
           "tokens": 710257,
           "cost_usd": 1.469097
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 279,
+          "steps": 14,
+          "tokens": 254885,
+          "cost_usd": 0.339789
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 442,
+          "steps": 30,
+          "tokens": 1296479,
+          "cost_usd": 1.565325
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -736,6 +814,22 @@
           "steps": 17,
           "tokens": 312453,
           "cost_usd": 0.753031
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.1,
+          "run_count": 3,
+          "duration_seconds": 144,
+          "steps": 9,
+          "tokens": 136771,
+          "cost_usd": 0.171247
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.03,
+          "run_count": 3,
+          "duration_seconds": 234,
+          "steps": 24,
+          "tokens": 803256,
+          "cost_usd": 0.813477
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.1,
@@ -870,6 +964,22 @@
           "tokens": 615002,
           "cost_usd": 1.177607
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 230,
+          "steps": 10,
+          "tokens": 168613,
+          "cost_usd": 0.21785
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 278,
+          "steps": 28,
+          "tokens": 1023333,
+          "cost_usd": 0.986764
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.1,
           "run_count": 3,
@@ -1002,6 +1112,22 @@
           "steps": 18,
           "tokens": 376242,
           "cost_usd": 0.762402
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 149,
+          "steps": 10,
+          "tokens": 163343,
+          "cost_usd": 0.236198
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 381,
+          "steps": 45,
+          "tokens": 2163281,
+          "cost_usd": 1.652437
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -1138,6 +1264,22 @@
           "tokens": 1872252,
           "cost_usd": 3.317272
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 412,
+          "steps": 24,
+          "tokens": 746045,
+          "cost_usd": 0.78018
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 963,
+          "steps": 78,
+          "tokens": 6557726,
+          "cost_usd": 4.515217
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.4,
           "run_count": 3,
@@ -1271,6 +1413,22 @@
           "tokens": 251447,
           "cost_usd": 0.561513
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 141,
+          "steps": 11,
+          "tokens": 162691,
+          "cost_usd": 0.21462
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 193,
+          "steps": 23,
+          "tokens": 694057,
+          "cost_usd": 0.64557
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.1,
           "run_count": 3,
@@ -1402,6 +1560,22 @@
           "steps": 14,
           "tokens": 237233,
           "cost_usd": 0.587465
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 160,
+          "steps": 12,
+          "tokens": 247902,
+          "cost_usd": 0.296746
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 183,
+          "steps": 18,
+          "tokens": 552692,
+          "cost_usd": 0.715268
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -1536,6 +1710,22 @@
           "tokens": 449139,
           "cost_usd": 0.988704
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 88,
+          "steps": 10,
+          "tokens": 167509,
+          "cost_usd": 0.236074
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 231,
+          "steps": 23,
+          "tokens": 743859,
+          "cost_usd": 0.786906
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -1668,6 +1858,22 @@
           "steps": 22,
           "tokens": 485768,
           "cost_usd": 0.880636
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.55,
+          "run_count": 3,
+          "duration_seconds": 109,
+          "steps": 11,
+          "tokens": 177195,
+          "cost_usd": 0.20197
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.55,
+          "run_count": 3,
+          "duration_seconds": 218,
+          "steps": 28,
+          "tokens": 1037553,
+          "cost_usd": 1.06241
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.55,
@@ -1803,6 +2009,22 @@
           "tokens": 208694,
           "cost_usd": 0.508987
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.1,
+          "run_count": 3,
+          "duration_seconds": 238,
+          "steps": 10,
+          "tokens": 142646,
+          "cost_usd": 0.185539
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.1,
+          "run_count": 3,
+          "duration_seconds": 150,
+          "steps": 17,
+          "tokens": 495491,
+          "cost_usd": 0.578386
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.1,
           "run_count": 3,
@@ -1934,6 +2156,22 @@
           "steps": 26,
           "tokens": 822045,
           "cost_usd": 1.439685
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 242,
+          "steps": 14,
+          "tokens": 292430,
+          "cost_usd": 0.34097
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 557,
+          "steps": 44,
+          "tokens": 2589513,
+          "cost_usd": 2.164229
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.7,
@@ -2068,6 +2306,22 @@
           "tokens": 594732,
           "cost_usd": 1.193844
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 253,
+          "steps": 13,
+          "tokens": 264013,
+          "cost_usd": 0.311185
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 438,
+          "steps": 47,
+          "tokens": 2596110,
+          "cost_usd": 1.994051
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -2201,6 +2455,22 @@
           "tokens": 840429,
           "cost_usd": 1.527971
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 323,
+          "steps": 16,
+          "tokens": 402273,
+          "cost_usd": 0.535606
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 621,
+          "steps": 45,
+          "tokens": 2839521,
+          "cost_usd": 2.444135
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -2333,6 +2603,22 @@
           "tokens": 555728,
           "cost_usd": 1.123414
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.1,
+          "run_count": 3,
+          "duration_seconds": 301,
+          "steps": 16,
+          "tokens": 301187,
+          "cost_usd": 0.381048
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.1,
+          "run_count": 3,
+          "duration_seconds": 361,
+          "steps": 38,
+          "tokens": 1780180,
+          "cost_usd": 1.443887
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.1,
           "run_count": 3,
@@ -2464,6 +2750,22 @@
           "steps": 23,
           "tokens": 1127628,
           "cost_usd": 1.639451
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 150,
+          "steps": 16,
+          "tokens": 383517,
+          "cost_usd": 0.434377
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.4,
+          "run_count": 3,
+          "duration_seconds": 617,
+          "steps": 55,
+          "tokens": 4279404,
+          "cost_usd": 3.099181
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -2599,6 +2901,22 @@
           "tokens": 487456,
           "cost_usd": 0.791706
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 164,
+          "steps": 11,
+          "tokens": 199941,
+          "cost_usd": 0.252627
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 169,
+          "steps": 23,
+          "tokens": 910585,
+          "cost_usd": 0.871244
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -2732,6 +3050,22 @@
           "steps": 62,
           "tokens": 5283255,
           "cost_usd": 4.83241
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.8,
+          "run_count": 3,
+          "duration_seconds": 480,
+          "steps": 44,
+          "tokens": 2311805,
+          "cost_usd": 1.912954
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.9,
+          "run_count": 3,
+          "duration_seconds": 1028,
+          "steps": 78,
+          "tokens": 9520144,
+          "cost_usd": 6.021184
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.47,
@@ -2867,6 +3201,22 @@
           "tokens": 3325204,
           "cost_usd": 4.082279
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.67,
+          "run_count": 3,
+          "duration_seconds": 468,
+          "steps": 40,
+          "tokens": 1488921,
+          "cost_usd": 1.599938
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 1333,
+          "steps": 92,
+          "tokens": 9360200,
+          "cost_usd": 6.009719
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.0,
           "run_count": 3,
@@ -3000,6 +3350,22 @@
           "steps": 31,
           "tokens": 1584405,
           "cost_usd": 2.235448
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.8,
+          "run_count": 3,
+          "duration_seconds": 468,
+          "steps": 25,
+          "tokens": 717828,
+          "cost_usd": 0.767575
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 650,
+          "steps": 47,
+          "tokens": 3563337,
+          "cost_usd": 2.970251
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.47,
@@ -3135,6 +3501,22 @@
           "tokens": 3002072,
           "cost_usd": 3.354709
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.5,
+          "run_count": 3,
+          "duration_seconds": 363,
+          "steps": 28,
+          "tokens": 1113119,
+          "cost_usd": 1.100843
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 875,
+          "steps": 66,
+          "tokens": 7302076,
+          "cost_usd": 4.985489
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.5,
           "run_count": 3,
@@ -3269,6 +3651,22 @@
           "tokens": 2092098,
           "cost_usd": 2.709596
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 193,
+          "steps": 18,
+          "tokens": 500505,
+          "cost_usd": 0.574661
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 570,
+          "steps": 53,
+          "tokens": 4618321,
+          "cost_usd": 3.263799
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.67,
           "run_count": 3,
@@ -3401,6 +3799,22 @@
           "steps": 52,
           "tokens": 3735342,
           "cost_usd": 4.345384
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 524,
+          "steps": 44,
+          "tokens": 2199892,
+          "cost_usd": 1.712079
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 1310,
+          "steps": 87,
+          "tokens": 9318413,
+          "cost_usd": 6.123646
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.33,
@@ -3536,6 +3950,22 @@
           "tokens": 2047021,
           "cost_usd": 2.546774
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 318,
+          "steps": 26,
+          "tokens": 930053,
+          "cost_usd": 0.902086
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 972,
+          "steps": 79,
+          "tokens": 8556410,
+          "cost_usd": 5.478258
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.8,
           "run_count": 3,
@@ -3668,6 +4098,22 @@
           "steps": 63,
           "tokens": 5160119,
           "cost_usd": 5.073769
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.67,
+          "run_count": 3,
+          "duration_seconds": 461,
+          "steps": 42,
+          "tokens": 2104038,
+          "cost_usd": 1.728046
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 1148,
+          "steps": 84,
+          "tokens": 10378057,
+          "cost_usd": 6.673851
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.67,
@@ -3802,6 +4248,22 @@
           "steps": 40,
           "tokens": 2184378,
           "cost_usd": 2.77739
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.67,
+          "run_count": 3,
+          "duration_seconds": 448,
+          "steps": 39,
+          "tokens": 1532192,
+          "cost_usd": 1.253948
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.33,
+          "run_count": 3,
+          "duration_seconds": 980,
+          "steps": 70,
+          "tokens": 7191682,
+          "cost_usd": 4.989151
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -3939,6 +4401,22 @@
           "tokens": 6863569,
           "cost_usd": 6.578541
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.0,
+          "run_count": 3,
+          "duration_seconds": 664,
+          "steps": 51,
+          "tokens": 3457866,
+          "cost_usd": 2.954441
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.0,
+          "run_count": 3,
+          "duration_seconds": 1419,
+          "steps": 90,
+          "tokens": 11952996,
+          "cost_usd": 7.837727
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.0,
           "run_count": 3,
@@ -4072,6 +4550,22 @@
           "steps": 36,
           "tokens": 1966961,
           "cost_usd": 2.834461
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 441,
+          "steps": 26,
+          "tokens": 897852,
+          "cost_usd": 0.946509
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 948,
+          "steps": 65,
+          "tokens": 5343129,
+          "cost_usd": 4.010636
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -4207,6 +4701,22 @@
           "tokens": 2340930,
           "cost_usd": 3.297753
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 374,
+          "steps": 26,
+          "tokens": 745764,
+          "cost_usd": 0.767651
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 1031,
+          "steps": 74,
+          "tokens": 5940006,
+          "cost_usd": 4.288738
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -4340,6 +4850,22 @@
           "tokens": 18882314,
           "cost_usd": 16.205544
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.0,
+          "run_count": 3,
+          "duration_seconds": 1983,
+          "steps": 95,
+          "tokens": 11386270,
+          "cost_usd": 7.825108
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 1890,
+          "steps": 130,
+          "tokens": 16293205,
+          "cost_usd": 11.596906
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.0,
           "run_count": 3,
@@ -4472,6 +4998,22 @@
           "steps": 32,
           "tokens": 1761788,
           "cost_usd": 2.34491
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 375,
+          "steps": 21,
+          "tokens": 552149,
+          "cost_usd": 0.608439
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 663,
+          "steps": 60,
+          "tokens": 4881555,
+          "cost_usd": 3.457889
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -4607,6 +5149,22 @@
           "tokens": 2207451,
           "cost_usd": 2.78024
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 454,
+          "steps": 34,
+          "tokens": 1387948,
+          "cost_usd": 1.225507
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 731,
+          "steps": 55,
+          "tokens": 4573874,
+          "cost_usd": 3.536207
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
           "run_count": 3,
@@ -4740,6 +5298,22 @@
           "steps": 46,
           "tokens": 3527519,
           "cost_usd": 3.791345
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 395,
+          "steps": 26,
+          "tokens": 842014,
+          "cost_usd": 0.848434
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 1.0,
+          "run_count": 3,
+          "duration_seconds": 920,
+          "steps": 81,
+          "tokens": 8772329,
+          "cost_usd": 5.775039
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 1.0,
@@ -4875,6 +5449,22 @@
           "tokens": 2955834,
           "cost_usd": 4.091008
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.7,
+          "run_count": 3,
+          "duration_seconds": 516,
+          "steps": 29,
+          "tokens": 972917,
+          "cost_usd": 0.979164
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.7,
+          "run_count": 3,
+          "duration_seconds": 1027,
+          "steps": 75,
+          "tokens": 6814655,
+          "cost_usd": 4.713415
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.7,
           "run_count": 3,
@@ -5008,6 +5598,22 @@
           "steps": 45,
           "tokens": 2909903,
           "cost_usd": 3.556347
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.0,
+          "run_count": 3,
+          "duration_seconds": 567,
+          "steps": 40,
+          "tokens": 2009613,
+          "cost_usd": 1.741692
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.0,
+          "run_count": 3,
+          "duration_seconds": 967,
+          "steps": 68,
+          "tokens": 6741213,
+          "cost_usd": 4.850327
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.0,
@@ -5143,6 +5749,22 @@
           "tokens": 3057342,
           "cost_usd": 3.499234
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.0,
+          "run_count": 3,
+          "duration_seconds": 415,
+          "steps": 34,
+          "tokens": 1452458,
+          "cost_usd": 1.344346
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.0,
+          "run_count": 3,
+          "duration_seconds": 990,
+          "steps": 76,
+          "tokens": 7594145,
+          "cost_usd": 5.24141
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.0,
           "run_count": 3,
@@ -5276,6 +5898,22 @@
           "steps": 39,
           "tokens": 2063349,
           "cost_usd": 2.743897
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.0,
+          "run_count": 3,
+          "duration_seconds": 479,
+          "steps": 29,
+          "tokens": 1198636,
+          "cost_usd": 1.196512
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.0,
+          "run_count": 3,
+          "duration_seconds": 815,
+          "steps": 58,
+          "tokens": 5015185,
+          "cost_usd": 3.761172
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.0,
@@ -5411,6 +6049,22 @@
           "tokens": 8694411,
           "cost_usd": 12.157699
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.97,
+          "run_count": 3,
+          "duration_seconds": 1478,
+          "steps": 127,
+          "tokens": 4194548,
+          "cost_usd": 4.394673
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.98,
+          "run_count": 3,
+          "duration_seconds": 4378,
+          "steps": 380,
+          "tokens": 35730084,
+          "cost_usd": 23.639741
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.58,
           "run_count": 3,
@@ -5542,6 +6196,22 @@
           "steps": 134,
           "tokens": 12175042,
           "cost_usd": 11.111927
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.0,
+          "run_count": 3,
+          "duration_seconds": 846,
+          "steps": 77,
+          "tokens": 6195930,
+          "cost_usd": 4.021902
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.33,
+          "run_count": 3,
+          "duration_seconds": 2257,
+          "steps": 193,
+          "tokens": 26125935,
+          "cost_usd": 15.93711
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.2,
@@ -5680,6 +6350,22 @@
           "tokens": 5801698,
           "cost_usd": 13.059808
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.54,
+          "run_count": 2,
+          "duration_seconds": 1882,
+          "steps": 112,
+          "tokens": 2717910,
+          "cost_usd": 4.374944
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.55,
+          "run_count": 2,
+          "duration_seconds": 4964,
+          "steps": 290,
+          "tokens": 15648489,
+          "cost_usd": 16.525461
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.47,
           "run_count": 2,
@@ -5814,6 +6500,22 @@
           "tokens": 5796170,
           "cost_usd": 10.902654
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.63,
+          "run_count": 3,
+          "duration_seconds": 1453,
+          "steps": 121,
+          "tokens": 3928789,
+          "cost_usd": 4.278611
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.6,
+          "run_count": 3,
+          "duration_seconds": 3824,
+          "steps": 266,
+          "tokens": 20519666,
+          "cost_usd": 16.344767
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.3,
           "run_count": 3,
@@ -5947,6 +6649,22 @@
           "tokens": 13043402,
           "cost_usd": 11.213706
         },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.59,
+          "run_count": 3,
+          "duration_seconds": 1219,
+          "steps": 134,
+          "tokens": 6006964,
+          "cost_usd": 4.567897
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.0,
+          "run_count": 3,
+          "duration_seconds": 2152,
+          "steps": 229,
+          "tokens": 23831289,
+          "cost_usd": 14.89482
+        },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.0,
           "run_count": 3,
@@ -6078,6 +6796,22 @@
           "steps": 256,
           "tokens": 21277186,
           "cost_usd": 19.341192
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.87,
+          "run_count": 2,
+          "duration_seconds": 2296,
+          "steps": 240,
+          "tokens": 12798807,
+          "cost_usd": 9.625288
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.87,
+          "run_count": 2,
+          "duration_seconds": 3973,
+          "steps": 407,
+          "tokens": 51745898,
+          "cost_usd": 32.004276
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.0,
@@ -6212,6 +6946,22 @@
           "steps": 186,
           "tokens": 23707558,
           "cost_usd": 20.432809
+        },
+        "gpt-6.3-astra-medium-codex": {
+          "score": 0.5,
+          "run_count": 2,
+          "duration_seconds": 2507,
+          "steps": 190,
+          "tokens": 18108675,
+          "cost_usd": 12.822507
+        },
+        "gpt-6.3-astra-xhigh-codex": {
+          "score": 0.0,
+          "run_count": 2,
+          "duration_seconds": 2386,
+          "steps": 204,
+          "tokens": 22002786,
+          "cost_usd": 15.126359
         },
         "gpt-6.2-sol-xhigh-miniswen": {
           "score": 0.5,
