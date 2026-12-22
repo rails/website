@@ -77,9 +77,9 @@ export function createChart(root, vendors) {
     });
   }
 
-  function connector(from, to, effort = false) {
+  function connectEfforts(from, to) {
     const link = document.createElement('span');
-    link.className = `ai__benchmark-point-connector${effort ? ' ai__benchmark-point-connector--effort' : ''}`;
+    link.className = 'ai__benchmark-point-connector';
     Object.assign(link.style, {
       left: `${from.x}px`,
       top: `${from.y}px`,
@@ -89,8 +89,7 @@ export function createChart(root, vendors) {
     points.append(link);
   }
 
-  function renderPoint({ item, origin, position }, showEffort) {
-    if (Math.hypot(position.x - origin.x, position.y - origin.y) > 2) connector(origin, position);
+  function renderPoint({ item, origin, position, pointSize }, showEffort) {
     const point = document.createElement('button');
     point.type = 'button';
     point.className = 'ai__benchmark-point';
@@ -99,8 +98,8 @@ export function createChart(root, vendors) {
     Object.assign(point.style, {
       left: `${position.x}px`,
       top: `${position.y}px`,
-      width: '28px',
-      height: '28px'
+      width: `${pointSize}px`,
+      height: `${pointSize}px`
     });
     point.setAttribute(
       'aria-label',
@@ -116,8 +115,23 @@ export function createChart(root, vendors) {
     const logo = document.createElement('img');
     Object.assign(logo, { src: vendors.get(item.model.vendor_id).logo, alt: '' });
     point.append(logo);
-    const label = appendText(point, 'span', item.model.name);
-    if (showEffort) appendText(label, 'small', item.model.effort);
+    // Keep the measured position and its displaced logo in one interactive target.
+    const dx = position.x - origin.x;
+    const dy = position.y - origin.y;
+    if (dx || dy) {
+      point.classList.add('ai__benchmark-point--pinned');
+      const pin = document.createElement('i');
+      pin.className = 'ai__benchmark-pin';
+      pin.setAttribute('aria-hidden', 'true');
+      pin.style.left = `calc(50% - ${dx}px)`;
+      pin.style.top = `calc(50% - ${dy}px)`;
+      pin.style.setProperty('--pin-angle', `${Math.atan2(dy, dx)}rad`);
+      pin.style.setProperty('--pin-length', `${Math.hypot(dx, dy) - pointSize / 2}px`);
+      point.append(pin);
+    }
+    const label = appendText(point, 'span', '');
+    const name = appendText(label, 'b', item.model.name);
+    if (showEffort) appendText(name, 'small', item.model.effort);
     points.append(point);
     return point;
   }
@@ -152,16 +166,31 @@ export function createChart(root, vendors) {
       if (!efforts.has(item.model.name)) efforts.set(item.model.name, []);
       efforts.get(item.model.name).push(item);
     }
-    for (const models of efforts.values()) {
-      for (let index = 1; index < models.length; index += 1) {
-        connector(coordinates(models[index - 1]), coordinates(models[index]), true);
+    const connectors = [];
+    for (const [name, group] of efforts) {
+      for (let index = 1; index < group.length; index += 1) {
+        const from = coordinates(group[index - 1]);
+        const to = coordinates(group[index]);
+        connectors.push({ name, from, to });
+        connectEfforts(from, to);
       }
     }
-    const placed = placePoints(chartModels, coordinates, plot.clientWidth, plot.clientHeight);
+    const placed = placePoints(
+      chartModels,
+      coordinates,
+      plot.clientWidth,
+      plot.clientHeight,
+      connectors
+    );
     const markers = placed.map((point) =>
       renderPoint(point, efforts.get(point.item.model.name).length > 1)
     );
     positionLabels(plot, markers);
+    if (document.fonts.status === 'loading') {
+      document.fonts.ready.then(() => {
+        if (points.contains(markers[0])) positionLabels(plot, markers);
+      });
+    }
   }
 
   for (const button of buttons) {
