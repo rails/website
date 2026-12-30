@@ -3,7 +3,7 @@ task_types:
   - id: atomic
     label: Atomic tasks
     stage: Stage 1
-    description: 19 small, self-contained tasks with a clear outcome.
+    description: 17 small, self-contained tasks with a clear outcome.
   - id: features
     label: Feature tickets
     stage: Stage 2

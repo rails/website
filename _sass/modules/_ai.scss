@@ -494,59 +494,123 @@ body.ai-dialog-open {
   }
 
   &__benchmark-point-connector {
-    background: rgba($color-red, 0.55);
-    height: 2px;
+    border-top: 2px dashed rgba($color-black, 0.3);
     pointer-events: none;
     position: absolute;
     transform-origin: left center;
     z-index: 0;
   }
 
-  &__benchmark-point-connector--effort {
-    background: none;
-    border-top: 2px dashed rgba($color-black, 0.3);
-    height: 0;
+  &__benchmark-pin {
+    $radius: 3px;
+
+    background: $color-red;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px $color-white;
+    color: rgba($color-black, 0.5);
+    height: 2 * $radius;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    width: 2 * $radius;
+
+    &::before {
+      background: currentColor;
+      content: "";
+      height: 1.5px;
+      left: 50%;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%) rotate(var(--pin-angle)) translateX($radius);
+      transform-origin: left center;
+      width: calc(var(--pin-length) - #{$radius});
+    }
   }
 
   &__benchmark-point {
     align-items: center;
-    background: $color-white;
-    border: 2px solid $color-red;
+    background: transparent;
+    border: 0;
     border-radius: 50%;
-    box-shadow: 0 4px 14px rgba($color-black, 0.2);
     cursor: pointer;
     display: flex;
     justify-content: center;
     padding: 0;
     position: absolute;
     transform: translate(-50%, -50%);
-    transition: box-shadow $transition, transform $transition;
     z-index: 1;
+
+    // Scale the circle, logo and label independently of the pin and lines.
+    &::before {
+      background: $color-white;
+      border: 2px solid $color-red;
+      border-radius: 50%;
+      box-shadow: 0 4px 14px rgba($color-black, 0.2);
+      content: "";
+      inset: 0;
+      position: absolute;
+      transition: transform $transition, box-shadow $transition, border-color $transition;
+      z-index: -1;
+    }
+
+    &--pinned::before {
+      border-color: rgba($color-black, 0.32);
+    }
 
     &:hover,
     &:focus-visible {
-      box-shadow: 0 6px 20px rgba($color-black, 0.32);
-      transform: translate(-50%, -50%) scale(1.08);
       z-index: 4;
+
+      &::before,
+      img,
+      b {
+        transform: scale(1.08);
+      }
+
+      &::before {
+        border-color: $color-red;
+        box-shadow: 0 6px 20px rgba($color-black, 0.32);
+      }
+
+      .ai__benchmark-pin {
+        box-shadow: 0 0 0 1px $color-white, 0 0 0 4px rgba($color-red, 0.14);
+        color: $color-red;
+      }
+
+      span::before {
+        background: $color-red;
+      }
     }
 
     img {
-      height: 43%;
+      height: 11px;
       object-fit: contain;
-      width: 43%;
+      transition: transform $transition;
+      width: 11px;
     }
 
-    span {
+    b {
       background: $color-white;
       border-radius: 3px;
       box-shadow: 0 1px 4px rgba($color-black, 0.15);
       color: $color-black;
+      display: block;
       font-size: 11px;
       font-weight: 700;
       line-height: 15px;
       padding: 2px 5px;
-      position: absolute;
+      transition: transform $transition;
       white-space: nowrap;
+
+      small {
+        color: $color-grey-5;
+        font-size: 10px;
+        font-weight: 400;
+        margin-left: 4px;
+      }
+    }
+
+    span {
+      position: absolute;
 
       // chart-layout.js positions the label and sets the line for labels further out.
       &::before {
@@ -559,13 +623,6 @@ body.ai-dialog-open {
         transform: rotate(var(--leader-angle));
         transform-origin: left center;
         width: var(--leader-length, 0);
-      }
-
-      small {
-        color: $color-grey-5;
-        font-size: 10px;
-        font-weight: 400;
-        margin-left: 4px;
       }
     }
   }
@@ -1412,7 +1469,7 @@ body.ai-dialog-open {
   @media(max-width: 767px) {
 
     // Smaller labels leave more room around the markers on phones.
-    &__benchmark-point span {
+    &__benchmark-point b {
       font-size: 9px;
       line-height: 12px;
       padding: 1px 4px;
@@ -1452,6 +1509,15 @@ body.ai-dialog-open {
   }
 
   @media(max-width: 600px) {
+
+    &__benchmark-chart__frame {
+      padding-left: 52px;
+      padding-right: 17px;
+    }
+
+    &__benchmark-chart__plot {
+      height: clamp(450px, calc(990px - 100vw), 670px);
+    }
 
     &__task-help__popover {
       max-width: 70vw;
